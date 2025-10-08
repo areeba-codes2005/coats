@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.con1 {
+    background-color: rgb(22, 66, 60) ;
+}
+.maihea {
+    color:rgb(196, 218, 210) ;
+    font-family: Garamond;
+    font-size: 4em;
+    text-decoration: none;
+}
+.fa-solid{
+    color:rgb(196, 218, 210) ;
+    font-size: 1.5em;
+}
+.navbar ul li a {
+    font-size: 1.1em;
+    color: rgb(22, 66, 60) !important;
+    font-weight: bold;
+}
+.carousel-inner, .carousel-item { 
+        background-color: rgb(22, 66, 60);
+  }
+.carousel-item img.carousel-image {
+    object-fit: contain;
+    height: 100vh;
+    width: 100vw; 
+    object-position: center;
+  }
+.sec1 {
+    margin-top: 8em;
+}
